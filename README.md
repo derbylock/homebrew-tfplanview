@@ -1,18 +1,18 @@
-# Derbylock Tfplanview
+# homebrew-tfplanview
 
-## How do I install these formulae?
+Homebrew tap for [tfplanview](https://github.com/derbylock/tfplanview), a
+macOS GUI for `terraform plan` with a resource tree and side-by-side
+old → new diff.
 
-`brew install derbylock/tfplanview/<formula>`
+Install:
 
-Or `brew tap derbylock/tfplanview` and then `brew install <formula>`.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "derbylock/tfplanview"
-brew "<formula>"
+```sh
+brew tap derbylock/tfplanview
+brew install tfplanview
 ```
 
-## Documentation
+The formula builds from source with the system Swift toolchain, so Xcode or
+the Command Line Tools must be installed.
 
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+Updating: tags on the main repo become new formula versions
+(`Formula/tfplanview.rb`).
