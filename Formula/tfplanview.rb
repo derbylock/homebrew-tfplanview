@@ -1,8 +1,8 @@
 class Tfplanview < Formula
   desc "macOS GUI for terraform plan with resource tree and side-by-side diff"
   homepage "https://github.com/derbylock/tfplanview"
-  url "https://github.com/derbylock/tfplanview/archive/refs/tags/v0.2.1.tar.gz"
-  sha256 "0e02ee34d1e6d948ca65aa914b591826462d10c29b6f1f2d6c0555bc9faeee42"
+  url "https://github.com/derbylock/tfplanview/archive/refs/tags/v0.2.2.tar.gz"
+  sha256 "31fab1e51570101d41781eb40810ece17be25e967bcacc4c5cda76bb37bd093e"
   license "MIT"
   head "https://github.com/derbylock/tfplanview.git", branch: "main"
 
